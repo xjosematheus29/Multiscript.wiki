@@ -1,7 +1,7 @@
 -Multiscript:
 Tenha tudo que você precisa em apenas um arquivo
 
--Código Do Script 1.5
+-Código Do Script 1.5:
 @echo off
 cls
 echo.
